@@ -1,5 +1,5 @@
 {
   "name": "prompt-master",
-  "owner": { "name": "prompt-master" },
+  "owner": { "name": "encresole" },
   "plugins": [{ "name": "prompt-master", "source": "./" }]
 }
